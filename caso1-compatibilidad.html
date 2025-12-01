@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Caso de Estudio – Compatibilidad PCIe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Estudio de Caso Nº1</h1>
+    <p>Compatibilidad entre GPU y Bus PCI Express</p>
+</header>
+
+<nav>
+    <a href="index.html">Introducción</a>
+    <a href="objetivos.html">Objetivos</a>
+    <a href="contenido.html">Contenido</a>
+    <a href="caso1-compatibilidad.html">Caso</a>
+    <a href="reflexion-conclusion.html">Reflexión</a>
+    <a href="bibliografia.html">Bibliografía</a>
+</nav>
+
+<div class="container">
+
+    <h2>Descripción del Problema</h2>
+
+    <p>
+        Una empresa de desarrollo instala una nueva tarjeta gráfica dedicada para 
+        acelerar el renderizado de una aplicación 3D, pero el software no aprovecha la aceleración por 
+        hardware debido a incompatibilidad con el bus PCIe.
+    </p>
+
+    <h2>Relación entre los Componentes</h2>
+
+    <h3>1. Tarjeta de expansión (GPU)</h3>
+    <p>
+        Una GPU moderna está diseñada para ejecutar miles de operaciones en paralelo, acelerando tareas
+        como renderizado, simulación o edición de video. Estas tarjetas requieren una conexión PCIe x16
+        para operar a máxima velocidad.
+    </p>
+
+
+    <h3>2. Bus PCI Express</h3>
+    <p>
+        PCI Express es la autopista de comunicación entre CPU, memoria y tarjetas de expansión.
+        Cada generación (2.0, 3.0, 4.0, 5.0) incrementa su velocidad. Si la GPU supera la capacidad del
+        bus, aparecen cuellos de botella.
+    </p>
+
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgiRkAeE-1lHT8f6j7cgBuNlhcZkX-vhwWVpMWlgzDejoc2gkFcgWZfM-FhAewytOmQL_mJ7JTWhp-paV7mP0AfaEtiQvgWUo-7NV2jnrX4m_j7gg2SQ3qIJ7Bg6vpXOMoTjxpj3WyzuopYYBy19U5E6mRzs8ZIALlZURds6Wcba56VJ5h5A0i1BZHNjSU/s800/Types-of-PCIe-Slots-1.jpg.webp"
+         alt="Diagrama PCIe lanes">
+
+    <h3>3. Software y Controladores</h3>
+    <p>
+        El software necesita APIs y drivers compatibles para usar la aceleración de la GPU. Si el sistema
+        no reconoce la tarjeta, se usará la CPU por defecto — perdiendo rendimiento.
+    </p>
+
+    <img src="https://www.coolmod.com/blog/wp-content/uploads/2024/12/driv-MINIATURAS.jpg"
+         alt="Drivers para tarjetas gráficas">
+
+    <h2>Causas Comunes del Problema</h2>
+    <ul>
+        <li>Diferencias entre versiones PCI Express.</li>
+        <li>Ranura PCIe funcionando en modo x4/x8 en lugar de x16.</li>
+        <li>Drivers obsoletos o incorrectos.</li>
+        <li>Software sin soporte de aceleración por hardware.</li>
+        <li>BIOS configurada incorrectamente.</li>
+    </ul>
+
+    <h2>Soluciones y Recomendaciones</h2>
+    <ul>
+        <li>Actualizar drivers oficiales.</li>
+        <li>Verificar desde BIOS el modo x16 en el puerto PCIe.</li>
+        <li>Activar GPU como dispositivo principal.</li>
+        <li>Actualizar la placa base si usa PCIe muy antiguo.</li>
+        <li>Diagnosticar el hardware con GPU-Z.</li>
+    </ul>
+
+    <img src="https://hardzone.es/app/uploads-hardzone.es/2021/06/CPU-Z-GPU.jpg"
+         alt="Ejemplo de herramienta GPU-Z">
+
+    <h2>Conclusión del Caso</h2>
+
+    <p>
+        La falta de compatibilidad entre la GPU, el bus PCIe y el software puede impedir el uso adecuado
+        de la aceleración por hardware. Conocer estos factores permite al desarrollador garantizar que sus
+        aplicaciones funcionen con el rendimiento esperado.
+    </p>
+
+</div>
+
+<footer>
+    ©2025 | Proyecto Académico
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contenido Técnico</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Desarrollo de Contenidos</h1>
+    <p>Arquitectura de comunicación interna y ampliación del hardware</p>
+</header>
+
+<nav>
+    <a href="index.html">Introducción</a>
+    <a href="objetivos.html">Objetivos</a>
+    <a href="contenido.html">Contenido</a>
+    <a href="caso1-compatibilidad.html">Caso</a>
+    <a href="reflexion-conclusion.html">Reflexión</a>
+    <a href="bibliografia.html">Bibliografía</a>
+</nav>
+
+<div class="container">
+
+    <h2>1. Funcionamiento de los Buses del Sistema</h2>
+
+    <p>
+        Un bus es una línea de comunicación que permite que los componentes del computador intercambien información.
+        Gracias a ellos, el procesador, la memoria, los puertos y los periféricos pueden coordinar sus actividades.
+        Sin estos canales, cada pieza del hardware estaría aislada y el sistema simplemente no podría operar.
+    </p>
+
+    <p>
+        Los buses funcionan como si fueran carreteras internas dentro del equipo: mientras más amplias y rápidas sean,
+        mayor será la capacidad del sistema para ejecutar varias tareas sin generar cuellos de botella.
+    </p>
+
+    <table>
+        <tr>
+            <th>Tipo de Bus</th>
+            <th>Descripción</th>
+            <th>Ejemplo Práctico</th>
+        </tr>
+
+        <tr>
+            <td><strong>Bus de Datos</strong></td>
+            <td>Transporta la información procesada entre los distintos módulos del sistema.</td>
+            <td>Carga de texturas desde la RAM hacia la GPU en un videojuego.</td>
+        </tr>
+
+        <tr>
+            <td><strong>Bus de Direcciones</strong></td>
+            <td>Indica las posiciones de memoria donde deben leerse o escribirse datos.</td>
+            <td>Acceder a un bloque específico de memoria para abrir una aplicación.</td>
+        </tr>
+
+        <tr>
+            <td><strong>Bus de Control</strong></td>
+            <td>Gestiona órdenes y señales de sincronización entre el hardware.</td>
+            <td>La CPU ordena a la RAM si debe leer o escribir información.</td>
+        </tr>
+    </table>
+
+    <p>
+        La combinación de estos tres tipos de buses permite que el computador procese información de manera eficiente y
+        coordinada, garantizando estabilidad y buen rendimiento.
+    </p>
+
+    <h2>2. Tarjetas de Expansión y su Impacto en el Sistema</h2>
+
+    <p>
+        Las tarjetas de expansión son componentes adicionales que se instalan para mejorar o extender las capacidades
+        del computador. Se conectan principalmente a través de ranuras PCI Express (PCIe), que varían en velocidad y
+        ancho de banda según su generación (PCIe 2.0, 3.0, 4.0, etc.).
+    </p>
+
+    <p>Las tarjetas de expansión más utilizadas incluyen:</p>
+
+    <ul>
+        <li><strong>Tarjetas gráficas:</strong> procesan gráficos en 2D/3D y aceleran tareas de IA.</li>
+        <li><strong>Tarjetas de red:</strong> añaden conectividad Ethernet o WiFi avanzada.</li>
+        <li><strong>Controladoras NVMe:</strong> permiten conectar discos SSD de alta velocidad.</li>
+        <li><strong>Tarjetas de sonido:</strong> optimizan calidad de audio para producción o gaming.</li>
+        <li><strong>Capturadoras de video:</strong> usadas para streaming, edición o monitoreo.</li>
+    </ul>
+
+    <h3>Relación entre Buses y Tarjetas de Expansión</h3>
+
+    <p>
+        El rendimiento de una tarjeta de expansión está directamente relacionado con la capacidad del bus al que se
+        conecta. Si el bus no es lo suficientemente rápido o es incompatible con la tarjeta, se producirá una pérdida
+        considerable de rendimiento.
+    </p>
+
+    <p>
+        Por ejemplo, una tarjeta gráfica moderna instalada en una placa base con un bus PCIe antiguo puede funcionar
+        correctamente, pero con una velocidad reducida debido a las limitaciones del hardware. Lo mismo puede ocurrir
+        con unidades NVMe o capturadoras que requieren grandes volúmenes de datos.
+    </p>
+
+    <p>
+        En pocas palabras, elegir componentes compatibles con el bus del sistema es fundamental para evitar cuellos
+        de botella, garantizar la estabilidad y permitir que el software aproveche al máximo la potencia del hardware.
+    </p>
+
+</div>
+
+<footer>
+    ©2025 | Proyecto Académico
+</footer>
+
+</body>
+</html>
